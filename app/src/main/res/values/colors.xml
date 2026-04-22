@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_green">#4CAF50</color>
+    <color name="primary_green_dark">#2E7D32</color>
+    <color name="primary_green_soft">#E8F5E9</color>
+    <color name="accent_yellow">#FFF8E1</color>
+    <color name="background_soft">#F6F8F7</color>
+    <color name="surface_card">#FFFFFFFF</color>
+    <color name="surface_stroke">#DDE7DE</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="calendar_blue">#1A73E8</color>
+</resources>
